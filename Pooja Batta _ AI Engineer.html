@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pooja Batta | AI Engineer</title>
+<style>
+:root{--bg:#f7f8fc;--surf:#fff;--tx:#161a2b;--mu:#5b6177;--bd:#e3e6f0;--ac:#5b5bf0;--ac2:#14b8a6;--gl:rgba(91,91,240,.12);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d0f1a;--surf:#151829;--tx:#eceefa;--mu:#9aa0ba;--bd:#262a42;--ac:#8b8bff;--ac2:#2dd4bf;--gl:rgba(139,139,255,.14)}}
+:root[data-theme="dark"]{--bg:#0d0f1a;--surf:#151829;--tx:#eceefa;--mu:#9aa0ba;--bd:#262a42;--ac:#8b8bff;--ac2:#2dd4bf;--gl:rgba(139,139,255,.14)}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--ac);text-decoration:none}
+.w{max-width:1040px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--bd)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:56px}
+nav b{font-size:17px}
+nav .l{display:flex;gap:18px;align-items:center;font-size:14px}
+nav .l a{color:var(--mu)}nav .l a:hover{color:var(--ac)}
+button{font:inherit;cursor:pointer;border:1px solid var(--bd);background:var(--surf);color:var(--tx);border-radius:999px;padding:4px 11px}
+.hero{padding:84px 0 56px;position:relative}
+.hero:before{content:"";position:absolute;inset:-40px 0 auto;height:380px;background:radial-gradient(600px 260px at 25% 30%,var(--gl),transparent),radial-gradient(500px 240px at 80% 10%,rgba(20,184,166,.12),transparent);z-index:-1}
+.tag{display:inline-block;font-size:13px;padding:4px 12px;border:1px solid var(--bd);background:var(--surf);border-radius:999px;color:var(--mu)}
+h1{font-size:clamp(36px,7vw,64px);line-height:1.08;margin:18px 0 14px;letter-spacing:-.02em}
+h1 span{background:linear-gradient(90deg,var(--ac),var(--ac2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:19px;color:var(--mu);max-width:640px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{padding:11px 20px;border-radius:12px;font-weight:600;border:1px solid var(--bd);background:var(--surf);color:var(--tx)}
+.btn.p{background:var(--ac);color:#fff;border-color:var(--ac)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:40px}
+.st{background:var(--surf);border:1px solid var(--bd);border-radius:16px;padding:16px 18px}
+.st b{display:block;font-size:26px;color:var(--ac)}.st small{color:var(--mu)}
+section{padding:54px 0}
+h2{font-size:28px;margin:0 0 6px;letter-spacing:-.01em}
+.sub{color:var(--mu);margin:0 0 26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
+.card{background:var(--surf);border:1px solid var(--bd);border-radius:18px;padding:22px;transition:.2s}
+.card:hover{transform:translateY(-3px);border-color:var(--ac)}
+.card h3{margin:0 0 6px;font-size:18px}.card p{margin:0 0 12px;color:var(--mu);font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{font-size:12.5px;padding:3px 10px;border-radius:999px;background:var(--gl);color:var(--ac)}
+.wip{font-size:12px;color:var(--ac2);font-weight:600;margin-left:6px}
+.tl{border-left:2px solid var(--bd);margin-left:6px;padding-left:24px}
+.job{position:relative;margin-bottom:30px}
+.job:before{content:"";position:absolute;left:-31px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--ac);box-shadow:0 0 0 4px var(--gl)}
+.job h3{margin:0;font-size:18px}.job .m{color:var(--mu);font-size:14px;margin-bottom:8px}
+.job ul{margin:0;padding-left:18px;color:var(--mu)}.job li{margin-bottom:5px}
+.job li b{color:var(--tx)}
+.sk h3{margin:0 0 10px;font-size:15px;color:var(--mu);text-transform:uppercase;letter-spacing:.06em}
+footer{border-top:1px solid var(--bd);padding:34px 0 40px;color:var(--mu);text-align:center;font-size:14px}
+@media(max-width:600px){nav .l a{display:none}.hero{padding-top:56px}}
+</style>
+</head>
+<body>
+<nav><div class="w"><b>Pooja Batta</b><div class="l"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a><button id="t" aria-label="Toggle theme">Theme</button></div></div></nav>
+
+<header class="hero"><div class="w">
+<span class="tag">Hyderabad, India · Open to AI/ML Engineer &amp; GenAI Developer roles</span>
+<h1>Building practical <span>GenAI &amp; ML systems</span> that save real hours.</h1>
+<p class="lead">I’m an aspiring AI engineer with real-world experience automating trade-compliance monitoring using Python and Claude. I build practical ML and RAG projects, from a document-grounded chatbot to a churn model tuned for recall.</p>
+<div class="cta"><a class="btn p" href="#projects">View projects</a><a class="btn" href="https://github.com/Pooja012">GitHub</a><a class="btn" href="https://linkedin.com/in/pooja-batta-9b4184254">LinkedIn</a></div>
+<div class="stats">
+<div class="st"><b>1,408 hrs</b><small>estimated manual review saved per year</small></div>
+<div class="st"><b>~60</b><small>external sources monitored every 4 hours</small></div>
+<div class="st"><b>MCA + BSc</b><small>Computer Applications &amp; Data Science</small></div>
+</div></div></header>
+
+<section id="about"><div class="w">
+<h2>About</h2><p class="sub">From data analysis to applied AI.</p>
+<p style="max-width:760px;color:var(--mu)">I started in data: SQL, Excel, Power BI and Tableau, validating high-volume business and compliance data for international clients. At Thomson Reuters I built a Python and Claude-powered workflow, using prompt design and responsible-AI practices, that replaced hours of daily manual review. I’m now extending that into applied AI engineering: I’ve built a source-grounded RAG chatbot with ChromaDB and sentence-transformers, a tuned churn prediction model and a Flask-based crop recommender, and I’m planning a RAG assistant for trade and regulatory documents.</p>
+</div></section>
+
+<section id="skills"><div class="w">
+<h2>Skills</h2><p class="sub">The toolkit I work with.</p>
+<div class="grid sk">
+<div class="card"><h3>GenAI &amp; LLMs</h3><div class="chips"><span class="chip">RAG</span><span class="chip">ChromaDB</span><span class="chip">sentence-transformers</span><span class="chip">Embeddings</span><span class="chip">Groq API</span><span class="chip">Claude API (automation)</span><span class="chip">Prompt-based apps</span><span class="chip">LLM fundamentals</span></div></div>
+<div class="card"><h3>Machine Learning</h3><div class="chips"><span class="chip">scikit-learn</span><span class="chip">Classification</span><span class="chip">Feature engineering</span><span class="chip">Model evaluation</span><span class="chip">Model tuning</span><span class="chip">Random Forest</span><span class="chip">Gradient Boosting</span></div></div>
+<div class="card"><h3>Programming &amp; Apps</h3><div class="chips"><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">pandas</span><span class="chip">NumPy</span><span class="chip">Matplotlib</span><span class="chip">Seaborn</span><span class="chip">Flask</span><span class="chip">Streamlit</span><span class="chip">Git &amp; GitHub</span><span class="chip">Jupyter</span></div></div>
+<div class="card"><h3>Learning next</h3><div class="chips"><span class="chip">Docker</span><span class="chip">Deeper LLM concepts</span><span class="chip">Advanced RAG workflows</span></div></div>
+<div class="card"><h3>Data &amp; Analytics</h3><div class="chips"><span class="chip">EDA</span><span class="chip">Data validation</span><span class="chip">Anomaly detection</span><span class="chip">Power BI</span><span class="chip">Tableau</span><span class="chip">Advanced Excel</span></div></div>
+</div></div></section>
+
+<section id="experience"><div class="w">
+<h2>Experience</h2><p class="sub">Where I’ve applied it.</p>
+<div class="tl">
+<div class="job"><h3>Global Trade Content Analyst · Thomson Reuters</h3><div class="m">Aug 2025 – Present · Denied Party Screening Team</div>
+<ul><li>Built a <b>Python and Claude-powered GenAI automation</b> that monitors ~60 external sources every 4 hours, saving an estimated <b>1,408 hours</b> of manual review annually.</li>
+<li>Mapped AS-IS workflows and designed automated TO-BE processes with the team.</li>
+<li>Monitor global sanctions data, flagging discrepancies and emerging risk patterns in a high-stakes domain.</li>
+<li>Analyze trade-compliance data in Excel and maintain monitoring dashboards.</li></ul></div>
+<div class="job"><h3>Information Process Enabler · Tata Consultancy Services</h3><div class="m">2024 – 2025</div>
+<ul><li>Validated and processed high-volume business data for an international client against quality and compliance requirements.</li>
+<li>Coordinated with cross-functional teams to hit deadlines and supported process improvement.</li></ul></div>
+</div></div></section>
+
+<section id="projects"><div class="w">
+<h2>Projects</h2><p class="sub">AI and ML work, plus the data foundations behind it.</p>
+<div class="grid">
+<div class="card"><h3>RAG Chatbot: Documentation Helper</h3><p>A document-grounded chatbot that ingests Markdown and text files, retrieves relevant chunks by semantic similarity, answers with source-based responses and declines when the answer isn’t in the retrieved context.</p><div class="chips"><span class="chip">Python</span><span class="chip">RAG</span><span class="chip">ChromaDB</span><span class="chip">sentence-transformers</span><span class="chip">Streamlit</span><span class="chip">Groq API</span></div><p style="margin:12px 0 0"><a href="https://github.com/Pooja012/rag-chatbot">View on GitHub →</a></p></div>
+<div class="card"><h3>Customer Churn Prediction</h3><p>Identifies telecom customers at risk of leaving. Cleaned and explored 7,043 customers, compared Logistic Regression, Random Forest and Gradient Boosting, tuned with GridSearchCV and chose a decision threshold to prioritize recall. About 0.85 ROC-AUC on the held-out test set.</p><div class="chips"><span class="chip">Python</span><span class="chip">scikit-learn</span><span class="chip">Gradient Boosting</span><span class="chip">GridSearchCV</span></div><p style="margin:12px 0 0"><a href="https://github.com/Pooja012/customer-churn-prediction">View on GitHub →</a></p></div>
+<div class="card"><h3>Crop Recommendation System</h3><p>Recommends suitable crops from soil nutrients, pH and rainfall. Random Forest classifier with engineered nutrient features and a Flask interface, at about 97% test accuracy on the public dataset.</p><div class="chips"><span class="chip">Random Forest</span><span class="chip">Flask</span><span class="chip">Feature engineering</span></div><p style="margin:12px 0 0"><a href="https://github.com/Pooja012/Crop-Recommendation-System">View on GitHub →</a></p></div>
+<div class="card"><h3>ShopSmart SQL Analytics</h3><p>Retail analytics on a synthetic e-commerce database: revenue trends, product performance, RFM customer segmentation, reporting views and indexes.</p><div class="chips"><span class="chip">SQL</span><span class="chip">SQLite</span></div><p style="margin:12px 0 0"><a href="https://github.com/Pooja012/shopsmart-sql-analytics">View on GitHub →</a></p></div>
+<div class="card"><h3>Retail Sales Analysis</h3><p>Answered business questions on sales, customer demographics and product categories using SQL, with cleaning and Excel dashboards.</p><div class="chips"><span class="chip">SQL</span><span class="chip">Excel</span></div><p style="margin:12px 0 0"><a href="https://github.com/Pooja012/Retail_sales.SQL">View on GitHub →</a></p></div>
+<div class="card"><h3>Netflix Movies &amp; TV Shows Analysis</h3><p>Explored content trends across types, ratings, countries, genres and release years, and presented them in Tableau.</p><div class="chips"><span class="chip">SQL</span><span class="chip">Tableau</span></div><p style="margin:12px 0 0"><a href="https://github.com/Pooja012/netflix.project">View on GitHub →</a></p></div>
+<div class="card"><h3>Trade Documents RAG Assistant<span class="wip">Planned</span></h3><p>A document assistant for trade and regulatory documents, focused on ingestion, embeddings, vector search and source-grounded answers.</p><div class="chips"><span class="chip">RAG</span><span class="chip">Vector search</span><span class="chip">Embeddings</span></div></div>
+</div></div></section>
+
+<section id="education"><div class="w">
+<h2>Education &amp; Certifications</h2><p class="sub">&nbsp;</p>
+<div class="grid">
+<div class="card"><h3>MCA</h3><p>Annamacharya Institute of Technology and Sciences (JNTU-affiliated) · 2024 – 2026</p></div>
+<div class="card"><h3>B.Sc. Data Science</h3><p>St. Ann’s College for Women, Osmania University · 2020 – 2023 · GPA 8.39</p></div>
+<div class="card"><h3>Certifications</h3><p>NIRMAN Data Analyst Course · Deloitte Data Analytics Job Simulation · Oracle SQL Explorer Badge · IBM SQL and Relational Databases 101 · Great Learning Data Science Foundation</p></div>
+</div></div></section>
+
+<section id="contact"><div class="w" style="text-align:center">
+<h2>Let’s work together</h2><p class="sub">Open to AI Engineer roles. Email is the best way to reach me.</p>
+<div class="cta" style="justify-content:center"><a class="btn p" href="mailto:poojabatta599012@gmail.com">poojabatta599012@gmail.com</a><a class="btn" href="https://linkedin.com/in/pooja-batta-9b4184254">LinkedIn</a><a class="btn" href="https://github.com/Pooja012">GitHub</a></div>
+</div></section>
+<footer>© Pooja Batta · Hyderabad, India</footer>
+<script>
+(function(){var r=document.documentElement,b=document.getElementById("t");
+try{var s=localStorage.getItem("theme");if(s)r.setAttribute("data-theme",s)}catch(e){}
+b.onclick=function(){var d=r.getAttribute("data-theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");var n=d==="dark"?"light":"dark";r.setAttribute("data-theme",n);try{localStorage.setItem("theme",n)}catch(e){}}})();
+</script>
+</body>
+</html>
